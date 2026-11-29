@@ -48,3 +48,28 @@ next-env.d.ts
 brand/concepts/src/fonts/
 brand/concepts/src/*.html
 
+# --- Environment: never commit real values -----------------------------------
+.env
+.env.*
+!.env.example
+# --- Build output ------------------------------------------------------------
+node_modules/
+dist/
+build/
+out/
+.next/
+.turbo/
+coverage/
+target/
+.gradle/
+# --- Editor and OS -----------------------------------------------------------
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+*.swp
+# --- Logs and local scratch --------------------------------------------------
+*.log
+.scratch/
