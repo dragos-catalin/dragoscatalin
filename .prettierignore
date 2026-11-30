@@ -14,3 +14,11 @@ brand/**/*.html
 # Markdown trackers: pre-commit `prettier --write` reflowed their tables; an aborted commit left the
 # reflow staged in the shared clone and git-autosync could not fast-forward (2026-10-17).
 docs/TRACKER.md
+
+# Generated artifacts (`pnpm notices` / `pnpm sbom`) — kept byte-for-byte so a regeneration diff is
+# meaningful and the committed file equals what the command writes.
+THIRD-PARTY-NOTICES.md
+sbom.cdx.json
+# generated ledger views - do not let a formatter rewrite a fold
+docs/DRAGOSCATALIN.csv
+docs/DRAGOSCATALIN.md
